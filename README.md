@@ -1,4 +1,4 @@
-# Profitability Determinants Analysis
+# 📈 Profitability Determinants Analysis
 
 Statistical analysis of 8,399 sales records to identify why a commercial company was missing its profit targets, and which factors drive profitability.
 
